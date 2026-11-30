@@ -118,3 +118,4 @@
 - 2026-11-27: Nginx
 - 2026-11-28: Kubernetes pods
 - 2026-11-29: Linux permissions
+- 2026-11-30: Docker networking
