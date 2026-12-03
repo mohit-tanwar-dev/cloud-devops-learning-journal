@@ -120,3 +120,4 @@
 - 2026-11-29: Linux permissions
 - 2026-11-30: Docker networking
 - 2026-12-02: Kubernetes pods
+- 2026-12-03: Git workflows
