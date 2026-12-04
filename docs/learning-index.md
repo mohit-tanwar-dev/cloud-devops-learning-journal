@@ -121,3 +121,4 @@
 - 2026-11-30: Docker networking
 - 2026-12-02: Kubernetes pods
 - 2026-12-03: Git workflows
+- 2026-12-04: Docker networking
