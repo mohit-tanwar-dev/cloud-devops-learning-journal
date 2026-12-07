@@ -124,3 +124,4 @@
 - 2026-12-04: Docker networking
 - 2026-12-05: Linux permissions
 - 2026-12-06: AWS S3 lifecycle
+- 2026-12-07: Kubernetes pods
