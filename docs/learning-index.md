@@ -127,3 +127,4 @@
 - 2026-12-07: Kubernetes pods
 - 2026-12-08: Git workflows
 - 2026-12-09: Nginx
+- 2026-12-11: Nginx
