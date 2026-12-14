@@ -131,3 +131,4 @@
 - 2026-12-12: Nginx
 - 2026-12-13: Git workflows
 - 2026-12-14: AWS S3 lifecycle
+- 2026-12-15: Linux permissions
