@@ -138,3 +138,4 @@
 - 2026-12-18: AWS S3 lifecycle
 - 2026-12-19: Docker networking
 - 2026-12-20: AWS S3 lifecycle
+- 2026-12-21: Kubernetes pods
