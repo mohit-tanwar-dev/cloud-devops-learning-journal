@@ -140,3 +140,4 @@
 - 2026-12-20: AWS S3 lifecycle
 - 2026-12-21: Kubernetes pods
 - 2026-12-22: Kubernetes pods
+- 2026-12-23: Nginx
