@@ -1,6 +1,6 @@
 # Cloud & DevOps Learning Log
 
-Notes from my B.Tech ECE journey at JECRC Jaipur: AWS, Docker, Kubernetes, Linux.
+Notes from my B.Tech journey at JECRC Jaipur: AWS, Docker, Kubernetes, Linux.
 
 - `docs/cloud/` - AWS and cloud concepts
 - `docs/devops/` - Docker, K8s, CI/CD
