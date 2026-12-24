@@ -1,7 +1,5 @@
 # Learning Index
 
-- 2026-08-04: AWS S3 lifecycle rules
-- 2026-08-04: Linux permissions
 - 2026-08-04: AWS S3 lifecycle
 - 2026-08-05: Git workflows
 - 2026-08-08: Docker networking
@@ -132,7 +130,6 @@
 - 2026-12-13: Git workflows
 - 2026-12-14: AWS S3 lifecycle
 - 2026-12-15: Linux permissions
-- 2026-12-16: AWS S3 lifecycle
 - 2026-12-16: Docker networking
 - 2026-12-17: Kubernetes pods
 - 2026-12-18: AWS S3 lifecycle
