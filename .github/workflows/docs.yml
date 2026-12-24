@@ -9,17 +9,21 @@ jobs:
   sync:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7.0.1
       - name: Update notes
         run: |
           TODAY=$(TZ='Asia/Kolkata' date '+%Y-%m-%d')
           TOPICS=("AWS S3 lifecycle" "Docker networking" "Kubernetes pods" "Linux permissions" "Nginx" "Git workflows")
           TOPIC=${TOPICS[$((RANDOM % ${#TOPICS[@]}))]}
           mkdir -p notes docs
-          echo "# $TODAY" > notes/${TODAY}.md
-          echo "Topic: $TOPIC" >> notes/${TODAY}.md
-          echo "Revised $TOPIC" >> notes/${TODAY}.md
-          echo "- $TODAY: $TOPIC" >> docs/learning-index.md
+          if [ ! -f "notes/${TODAY}.md" ]; then
+            echo "# $TODAY" > notes/${TODAY}.md
+            echo "Topic: $TOPIC" >> notes/${TODAY}.md
+            echo "Revised $TOPIC" >> notes/${TODAY}.md
+          fi
+          if ! grep -qF -- "- ${TODAY}:" docs/learning-index.md; then
+            echo "- $TODAY: $TOPIC" >> docs/learning-index.md
+          fi
       - name: Commit
         run: |
           git config user.name "mohit-tanwar-dev"
